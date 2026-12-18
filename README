@@ -1,0 +1,15 @@
+Official implementation of the paper:
+
+PhytoPoly-HGP: Multimodal Benchmark Construction, Cross-Granularity Bioactivity Annotation Prediction, and Codonopsis Holdout Evaluation for Medicinal Polysaccharides
+
+Overview
+
+PhytoPoly-HGP is a multimodal benchmark and cross-granularity positive–unlabeled learning framework for medicinal polysaccharide bioactivity annotation prediction. It integrates a homology-grouped literature benchmark (PhytoPoly-Bench), a dual-paradigm macroscopic and directed glycan-graph network with two-stage probability calibration (CG-PUGNN), genus-held-out Codonopsis evaluation, and explicit-solvent human Galectin-3 molecular dynamics simulations.
+
+Code Availability
+
+The code and the PhytoPoly-Bench benchmark dataset will be publicly released after the paper is accepted.
+
+Citation
+
+The citation information will be updated after publication.
